@@ -1,0 +1,28 @@
+# Ignorar ambientes virtuais
+venv/
+.venv/
+.venv_new/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+db.sqlite3
+
+# Ambiente
+.env
+*.env
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Static files coletados
+staticfiles/
+
+# Node (caso use)
+node_modules/
